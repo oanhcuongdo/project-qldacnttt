@@ -1,0 +1,66 @@
+# 04. Ma Trận Trách Nhiệm RACI Và Kiểm Soát Phạm Vi
+
+> **Dự án:** Dự án 01 - Đề tài Nghiên cứu khoa học (NCKH)  
+> **Tên đề tài:** Nghiên cứu và xây dựng hệ thống đánh giá năng lực sinh viên dựa trên dấu vết quá trình học tập trong bối cảnh sử dụng AI tạo sinh  
+> **Nhóm thực hiện:** `nhom09-66httt2`  
+> **Giảng viên hướng dẫn:** Đỗ Oanh Cường  
+> **Người phụ trách tệp:** [Pham Duc Anh - Mã SV2451160746]
+
+---
+
+## 1. Quy Ước Ma Trận RACI
+
+- **R (Responsible - Thực hiện):** Người trực tiếp triển khai gói công việc. *(Mỗi dòng có ít nhất một `R`.)*
+- **A (Accountable - Chịu trách nhiệm chính):** Người chịu trách nhiệm cuối cùng và phê duyệt đầu ra. *(Mỗi dòng chỉ có duy nhất một `A`.)*
+- **C (Consulted - Tham vấn):** Người đóng góp ý kiến chuyên môn, phản biện trước khi hoàn thiện.
+- **I (Informed - Được thông báo):** Người được cập nhật kết quả và trạng thái sau khi hoàn thành.
+
+### Danh sách nhân sự viết tắt trong bảng:
+- **ST:** Nguyễn Sơn Tùng (`2451160848`) — Nhóm trưởng (PM)
+- **MA:** Nguyễn Thị Minh Anh (`2451160744`) — Thành viên (Tech Lead/Dev)
+- **TT:** Nguyễn Thanh Thúy (`2451160835`) — Thành viên (Dev/QA)
+- **ĐA:** Phạm Đức Anh (`2451160746`) — Thành viên (BA)
+- **TK:** Nguyễn Trung Kiên (`2451160800`) — Thành viên (Dev/QA)
+
+---
+
+## 2. Ma Trận Trách Nhiệm RACI Theo Gói Công Việc WBS
+
+| Mã WBS | Tên gói công việc (khớp tệp `03_wbs_phan_ra_cong_viec.md`) | ST | MA | TT | ĐA | TK |
+| :-: | :--- | :-: | :-: | :-: | :-: | :-: |
+| `1.1.1` | Xác định mục tiêu, phạm vi & lập kế hoạch dự án | A | C | C | R | C |
+| `1.1.2` | Nghiên cứu tổng quan tài liệu | C | C | I | A/R | R |
+| `1.1.3` | Xây dựng bộ chỉ số đánh giá quá trình | A | R | C | R | I |
+| `1.2.1` | Khảo sát nhu cầu & đặc tả yêu cầu (SRS) | C | C | C | A/R | I |
+| `1.2.2` | Thiết kế kiến trúc & luồng dữ liệu dấu vết | C | A/R | I | C | C |
+| `1.2.3` | Thiết kế CSDL (ERD) & UI/UX Dashboard | I | A | R | C | C |
+| `1.3.1` | Thiết lập môi trường & khung dự án | I | A/R | C | I | R |
+| `1.3.2` | Phát triển module thu thập dấu vết bài làm & AI | I | A/R | R | I | R |
+| `1.3.3` | Phát triển module phân tích & tính toán chỉ số | C | A/R | I | C | R |
+| `1.3.4` | Phát triển Dashboard cho giảng viên | C | R | A/R | C | R |
+| `1.4.1` | Xây dựng dữ liệu mẫu & kịch bản kiểm thử | C | C | A/R | C | R |
+| `1.4.2` | Kiểm thử, đo lường & hiệu chỉnh hệ thống | I | R | A/R | I | R |
+| `1.4.3` | Phân tích kết quả thực nghiệm | A | C | R | R | I |
+| `1.5.1` | Viết báo cáo tổng kết đề tài NCKH | A | C | C | R | R |
+| `1.5.2` | Chuẩn bị slide & kịch bản demo | A/R | R | C | R | C |
+| `1.5.3` | Nghiệm thu nội bộ & nộp bài đúng quy chuẩn | A/R | C | C | C | C |
+
+*(Lưu ý: Kiểm tra lại sự khớp nối trách nhiệm giữa các thành viên để đảm bảo khối lượng phân bổ hợp lý theo vai trò PM, BA, Tech Lead/Dev, Dev/QA.)*
+
+---
+
+## 3. Quy Trình Kiểm Soát Phạm Vi (Scope Control)
+
+### 3.1. Nguyên tắc kiểm soát phạm vi
+- Mọi thay đổi liên quan đến bộ chỉ số đánh giá, tính năng thu thập dấu vết/tương tác AI, Dashboard giảng viên hoặc các gói WBS đã chốt phải đi qua quy trình Yêu cầu thay đổi (**Change Request - CR**).
+- Ngăn chặn hiện tượng thêm tính năng tùy tiện (Scope Creep), ví dụ tự ý mở rộng sang xây dựng LMS hoàn chỉnh hay huấn luyện LLM riêng ngoài phạm vi đã duyệt.
+
+### 3.2. Các bước xử lý Yêu cầu thay đổi (Change Request)
+1. **Bước 1 - Đề xuất thay đổi:** Thành viên nêu rõ hạng mục/mã WBS cần điều chỉnh, lý do phát sinh (ví dụ: góp ý từ GVHD Đỗ Oanh Cường, hạn chế API AI hoặc dữ liệu thu thập thực tế).
+2. **Bước 2 - Đánh giá tác động:** PM (Nguyễn Sơn Tùng), BA (Phạm Đức Anh) và Tech Lead (Nguyễn Thị Minh Anh) đánh giá mức độ ảnh hưởng đến phạm vi, tiến độ, nhân lực và rủi ro kỹ thuật.
+3. **Bước 3 - Phê duyệt / Từ chối:**
+   - Thay đổi nhỏ không ảnh hưởng mốc bàn giao: Nhóm họp và PM phê duyệt.
+   - Thay đổi lớn làm thay đổi sản phẩm cốt lõi (`D1`–`D5`) hoặc tiến độ: Xin ý kiến Giảng viên hướng dẫn trước khi áp dụng.
+4. **Bước 4 - Cập nhật chuẩn cơ sở & thông báo:** Điều chỉnh đồng bộ `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md`, bảng RACI và ghi nhận vào nhật ký thay đổi.
+
+*(Chi tiết biểu mẫu Change Request và Nhật ký thay đổi được tách riêng tại [05_kiem_soat_thay_doi_pham_vi.md](./05_kiem_soat_thay_doi_pham_vi.md) dành cho thành viên thứ 5 nếu nhóm phân công 5 tệp độc lập.)*
