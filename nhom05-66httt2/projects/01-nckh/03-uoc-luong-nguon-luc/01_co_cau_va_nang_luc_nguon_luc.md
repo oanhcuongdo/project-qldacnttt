@@ -37,7 +37,7 @@ RBS 0.0: NGUỒN LỰC DỰ ÁN NCKH (NHÓM 05 – 66HTTT2)
 └── 4.0 Ngân sách & Dự phòng (Budget & Contingency)        [Đơn vị: VNĐ]
     ├── 4.1 Chi phí trực tiếp hạ tầng, phần mềm & API (0 VNĐ – dùng gói miễn phí/mã nguồn mở)
     ├── 4.2 Chi phí nhân công quy đổi giả định (tham chiếu lập dự toán ở tệp 02)
-    └── 4.3 Quỹ dự phòng rủi ro (Contingency Reserve: 15% tổng giờ công cơ bản)
+    └── 4.3 Quỹ dự phòng rủi ro (Contingency Reserve: 15% tổng giờ công cơ bản)     
 ```
 
 **Bảng tổng hợp chi tiết 04 nhóm nguồn lực RBS và đơn vị đo chuẩn hóa:**
