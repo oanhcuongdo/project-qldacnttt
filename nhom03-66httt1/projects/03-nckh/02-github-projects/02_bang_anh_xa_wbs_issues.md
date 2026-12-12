@@ -20,7 +20,7 @@
 | :-: | :--- | :---: | :---: | :--- | :--- | :---: | :---: |
 | 1 | **Nguyễn Gia Tăng** | `@nguyengiatang` | PM | `#15`, `#16`, `#13`, `#10`, `#11`, `#1`, `#3`, `#4`, `#8`, `#9` (10) | `1.1.1`, `1.1.2`, `1.2.1`, `1.2.3`, `1.2.4`, `1.3.1`, `1.3.3`, `1.3.4`, `1.4.2`, `1.4.3` | **10** | `[x]` **Đã cập nhật (10/10)** |
 | 2 | **Lê Thành Hiển** | `@Hle272` | Dev 1 | `#12`, `#13`, `#14`, `#1`, `#2`, `#4`, `#5`, `#6`, `#7`, `#8` (10) | `1.2.2`, `1.3.2`, `1.3.5` | **3** | `[ ]` Chờ cập nhật |
-| 3 | **Trần Đức Thiện** | `@thien2451160828` | Dev 2 | `#12`, `#13`, `#14`, `#10`, `#11`, `#2`, `#3`, `#4`, `#6`, `#7`, `#8`, `#9` (12) | `1.1.3` | **1** | `[ ]` Chờ cập nhật |
+| 3 | **Trần Đức Thiện** | `@thien2451160828` | Dev 2 | `#12`, `#13`, `#14`, `#10`, `#11`, `#2`, `#3`, `#4`, `#6`, `#7`, `#8`, `#9` (12) | `1.1.3` | **1** | `[x]` **Đã cập nhật (1/1)** |
 | 4 | **Đinh Phúc Đông** | `@dongphucdinh` | BA | `#15`, `#16`, `#13`, `#14`, `#10`, `#11`, `#1`, `#3`, `#4`, `#6`, `#9` (11) | `1.3.6` | **1** | `[ ]` Chờ cập nhật |
 | 5 | **Ngọ Thị Thu Hà** | `@nthuha06` | QA | `#16`, `#11`, `#2`, `#5`, `#7`, `#8`, `#9` (7) | `1.4.1` | **1** | `[ ]` Chờ cập nhật |
 
@@ -38,7 +38,7 @@
 | :---: | :--- | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **`1.1.1`** | Lập hồ sơ khởi tạo, tuyên bố phạm vi, phân tích nghiệp vụ và chốt baseline | [`#15`](https://github.com/nguyengiatang/project-qldacnttt/issues/15) | `GĐ 1: Khởi tạo & xác lập phạm vi` | `@dongphucdinh`, **`@nguyengiatang`** | `14.0 h` | `2026-11-30` | `2026-12-04` | `—` | **Done** *(Closed)* |
 | **`1.1.2`** | Lập WBS, kế hoạch tiến độ, ma trận RACI, ước lượng chi phí và sổ đăng ký rủi ro | [`#16`](https://github.com/nguyengiatang/project-qldacnttt/issues/16) | `GĐ 1: Khởi tạo & xác lập phạm vi` | `@dongphucdinh`, **`@nguyengiatang`**, `@nthuha06` | `16.0 h` | `2026-12-02` | `2026-12-08` | `#15` (`1.1.1`) | **Done** *(Closed)* |
-| **`1.1.3`** | Thiết lập môi trường Local Dev và chuẩn bị thiết bị phần cứng | *(`@thien2451160828` cập nhật)* | *(`@thien2451160828` cập nhật)* | *(`@thien2451160828` cập nhật)* | *(`—`)* | *(`YYYY-MM-DD`)* | *(`YYYY-MM-DD`)* | *(`—`)* | *(`—`)* |
+| **`1.1.3`** | Thiết lập môi trường Local Dev và chuẩn bị thiết bị phần cứng | [`#12`](https://github.com/nguyengiatang/project-qldacnttt/issues/12) | `GĐ 1: Khởi tạo & xác lập phạm vi` | `@Hle272`, **`@thien2451160828`** | `13.0 h` | `2026-12-05` | `2026-12-10` | `—` | **In Progress** *(Open)* |
 | **`1.2.1`** | Thiết kế kiến trúc Client–Server + Edge và đặc tả RESTful API, JWT/RBAC, chuẩn mã hóa sinh trắc | [`#13`](https://github.com/nguyengiatang/project-qldacnttt/issues/13) | `GĐ 2: Thiết kế kiến trúc, CSDL & giao diện` | `@dongphucdinh`, `@Hle272`, **`@nguyengiatang`**, `@thien2451160828` | `16.0 h` | `2026-12-06` | `2026-12-14` | `#15` (`1.1.1`), `#12` (`1.1.3`) | **In Progress** *(Open)* |
 | **`1.2.2`** | Thiết kế CSDL quan hệ MySQL/PostgreSQL | *(`@Hle272` cập nhật)* | *(`@Hle272` cập nhật)* | *(`@Hle272` cập nhật)* | *(`—`)* | *(`YYYY-MM-DD`)* | *(`YYYY-MM-DD`)* | *(`—`)* | *(`—`)* |
 | **`1.2.3`** | Thiết kế luồng & giao diện Web cho Sinh viên và Giảng viên | [`#10`](https://github.com/nguyengiatang/project-qldacnttt/issues/10) | `GĐ 2: Thiết kế kiến trúc, CSDL & giao diện` | `@dongphucdinh`, **`@nguyengiatang`**, `@thien2451160828` | `14.0 h` | `2026-12-10` | `2026-12-17` | `#15` (`1.1.1`), `#13` (`1.2.1`) | **To Do** *(Open)* |
